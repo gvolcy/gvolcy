@@ -28,12 +28,30 @@
 
 Production **stake-pool + multi-chain node ops**. I keep BPs quiet around leader slots, upgrade **relays first**, pin images from **GHCR**, and ship observe-only Discord alerts for pool params, key hygiene, and relay reachability.
 
+### 📡 currently running
+
+```text
+ image   ghcr.io/gvolcy/hybrid-node:cardano-11.1.3
+ BPs     cardano-volcy · cardano-silem          (mainnet)
+ relays  relaynode1.volcyada.com:3002
+         relaynode2.volcyada.com:3003
+         relaynode3.volcyada.com:3007
+ also    Apex Fusion · Midnight · Leios · Dijkstra · preprod/preview
+ watch   pool-params · key-audit · relay TCP → Discord node-alert
+```
+
+<img src="./Media/divider.svg" width="320" alt=""/>
+
+### 🜲 pools
+
 <div align="center">
 
-| 🜲 **VOLCY** | 🜲 **SILEM** | ⚙️ **Hybrid-Node** |
+| | **VOLCY** | **SILEM** |
 |:---:|:---:|:---:|
-| [![VOLCY](https://raw.githubusercontent.com/gvolcy/VOLCY/main/logo64x64.png)](https://github.com/gvolcy/VOLCY) | [![SILEM](https://raw.githubusercontent.com/gvolcy/SILEM/main/icon.png)](https://github.com/gvolcy/SILEM) | [![Hybrid-Node](https://img.shields.io/badge/Hybrid--Node-0E7490?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/gvolcy/Hybrid-Node) |
-| Cardano SPO | Silem Foundation | Docker · Helm · K3s |
+| | [![VOLCY](https://raw.githubusercontent.com/gvolcy/VOLCY/main/logo64x64.png)](https://github.com/gvolcy/VOLCY) | [![SILEM](https://raw.githubusercontent.com/gvolcy/SILEM/main/icon.png)](https://github.com/gvolcy/SILEM) |
+| | VolcyADA SPO | Silem Foundation |
+| explorers | [![cexplorer](https://img.shields.io/badge/Cexplorer-0033AD?style=flat-square)](https://cexplorer.io/pool/pool1u0u2s080a5plun4acn6s70xa3q98ct7skt88l7w6nnwwyl9ecym) [![adapools](https://img.shields.io/badge/AdaPools-0E7490?style=flat-square)](https://adapools.org/pool/e3f8a83cefed03fe4ebdc4f50f3cdd880a7c2fd0b2ce7ff9da9cdce2) [![pooltool](https://img.shields.io/badge/PoolTool-102A43?style=flat-square)](https://pooltool.io/pool/e3f8a83cefed03fe4ebdc4f50f3cdd880a7c2fd0b2ce7ff9da9cdce2/epochs) | [![cexplorer](https://img.shields.io/badge/Cexplorer-0033AD?style=flat-square)](https://cexplorer.io/pool/pool1yze2j2m286u2evnsphkaz3uyx805wxrg9qqn9ftns43kypl45kq) [![adapools](https://img.shields.io/badge/AdaPools-0E7490?style=flat-square)](https://adapools.org/pool/20b2a92b6a3eb8acb2700dedd1478431df471868280132a573856362) [![pooltool](https://img.shields.io/badge/PoolTool-102A43?style=flat-square)](https://pooltool.io/pool/20b2a92b6a3eb8acb2700dedd1478431df471868280132a573856362/epochs) |
+| meta | [github.com/gvolcy/VOLCY](https://github.com/gvolcy/VOLCY) | [github.com/gvolcy/SILEM](https://github.com/gvolcy/SILEM) |
 
 </div>
 
@@ -96,18 +114,16 @@ Production **stake-pool + multi-chain node ops**. I keep BPs quiet around leader
 
 ### 🧰 stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/cardano--node-0B1220?style=flat-square&logo=cardano&logoColor=0033AD" alt="cardano-node"/>
-  <img src="https://img.shields.io/badge/Mithril-0B1220?style=flat-square&logo=apache&logoColor=67E8F9" alt="Mithril"/>
-  <img src="https://img.shields.io/badge/CNCLI-0B1220?style=flat-square&logo=gnubash&logoColor=A5F3FC" alt="CNCLI"/>
-  <img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GHCR-0B1220?style=flat-square&logo=github&logoColor=white" alt="GHCR"/>
-  <img src="https://img.shields.io/badge/Helm-0B1220?style=flat-square&logo=helm&logoColor=0F1689" alt="Helm"/>
-  <img src="https://img.shields.io/badge/K3s-0B1220?style=flat-square&logo=kubernetes&logoColor=326CE5" alt="K3s"/>
-  <img src="https://img.shields.io/badge/Prometheus-0B1220?style=flat-square&logo=prometheus&logoColor=E6522C" alt="Prometheus"/>
-  <img src="https://img.shields.io/badge/Grafana-0B1220?style=flat-square&logo=grafana&logoColor=F46800" alt="Grafana"/>
-  <img src="https://img.shields.io/badge/Discord-0B1220?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord"/>
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,prometheus,grafana,githubactions,git&theme=dark" alt="ops stack"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/cardano--node_11.1.3-0033AD?style=for-the-badge&logo=cardano&logoColor=white" alt="cardano-node"/>
+  <img src="https://img.shields.io/badge/Mithril_2642.0-0E7490?style=for-the-badge" alt="Mithril"/>
+  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
+  <img src="https://img.shields.io/badge/K3s-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="K3s"/>
+  <img src="https://img.shields.io/badge/GHCR-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GHCR"/>
+  <img src="https://img.shields.io/badge/Discord_alerts-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</div>
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
