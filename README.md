@@ -1,11 +1,10 @@
 <!--
-  Profile README — gvolcy / Greg
-  Story first: infrastructure experience across ecosystems.
-  VOLCY & SILEM visible, not the whole page.
+  Profile README — Greg (gvolcy)
+  Independent infrastructure operator. Ecosystems first; pools visible.
 -->
 
 <div align="center">
-  <img src="./Media/banner.svg" alt="Hi, I'm Greg — Cardano SPO, infrastructure, local AI" width="100%"/>
+  <img src="./Media/banner.svg" alt="Hi, I'm Greg — Independent Infrastructure Operator" width="100%"/>
 </div>
 
 <br/>
@@ -19,7 +18,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=67E8F9&center=true&vCenter=true&width=780&height=45&lines=Cardano+SPO+%7C+Infrastructure+Operator+%7C+Local+AI+Builder;DijkstraNet+%C2%B7+Midnight+%C2%B7+Leios+%C2%B7+Apex+Fusion;Long-term+reliability+%C2%B7+decentralization+%C2%B7+community" alt="typing headline"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=67E8F9&center=true&vCenter=true&width=820&height=48&lines=Independent+Infrastructure+Operator;Cardano+SPO+%7C+Multi-Chain+Infrastructure+%7C+Local+AI;Building+independently.+Operating+infrastructure." alt="typing headline"/>
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
@@ -27,28 +26,62 @@
 
 ## Hi, I’m Greg 👋
 
-**Cardano SPO · Blockchain Infrastructure Operator · Local AI Builder**
+**Independent Infrastructure Operator · Cardano SPO · Multi-Chain Infrastructure · Local AI**
 
-I’m a blockchain infrastructure operator and technology enthusiast focused on building, operating, and maintaining reliable decentralized infrastructure.
+I’m an independent infrastructure operator with a focus on decentralized networks, blockchain infrastructure, self-hosted systems, and open-source technology.
 
-Active in the Cardano ecosystem since the **Incentivized Testnet (ITN)**, I’ve been involved in stake pool operations, blockchain infrastructure, testnet participation, and decentralized network development.
+My journey in the Cardano ecosystem began during the **Incentivized Testnet (ITN) in 2019**. Since then, I’ve been involved in stake pool operations, block production, relay infrastructure, and multi-network testnet participation.
 
-My focus is on long-term infrastructure reliability, decentralization, open-source technology, and community growth.
+My focus is building reliable, secure, and independently operated infrastructure while exploring the intersection of blockchain technology and locally hosted artificial intelligence.
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
-## 🚀 Current focus
+## 🚀 Current projects & ecosystems
 
-| Area | What I’m doing |
-|------|----------------|
-| **Cardano** | Stake pool operations and decentralized infrastructure |
+| | |
+|--:|:--|
+| **VOLCY Pool** | Independent Cardano stake pool operations and network participation |
+| **Cardano** | Mainnet infrastructure, block production, relays, and ecosystem development |
 | **DijkstraNet** | Testnet infrastructure and network participation |
-| **Midnight** | Privacy-focused blockchain ecosystem |
+| **Midnight** | Privacy-focused blockchain infrastructure and ecosystem participation |
 | **Leios** | Cardano scalability research and testnet participation |
 | **Apex Fusion** | Multi-chain infrastructure and network operations |
-| **Local AI** | Self-hosted AI models, agents, and private computing |
-| **VOLCY** | Independent Cardano stake pool operations |
-| **SILEM** | Technology-driven social impact, education, and child nutrition |
+| **SILEM** | Technology-driven social initiative — blockchain education, community development, child nutrition & education in Haiti |
+
+<div align="center">
+
+<a href="https://github.com/gvolcy/VOLCY"><img src="https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/logo.png" alt="VOLCY" width="88" height="88"/></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/gvolcy/SILEM"><img src="https://raw.githubusercontent.com/gvolcy/SILEM/main/icon.png" alt="SILEM" width="64" height="64"/></a>
+
+<sub>
+[VOLCY on Cexplorer](https://cexplorer.io/pool/pool1u0u2s080a5plun4acn6s70xa3q98ct7skt88l7w6nnwwyl9ecym)
+·
+[SILEM on Cexplorer](https://cexplorer.io/pool/pool1yze2j2m286u2evnsphkaz3uyx805wxrg9qqn9ftns43kypl45kq)
+</sub>
+
+</div>
+
+<img src="./Media/divider.svg" width="320" alt=""/>
+
+## 🤖 Local AI & self-hosted computing
+
+I’m exploring private, locally hosted AI infrastructure with an emphasis on independence, privacy, and control over computing resources.
+
+**Hardware**
+- ASUS Ascent GX10 (NVIDIA Grace Blackwell)
+- 128GB unified memory
+- 1TB NVMe storage
+
+**Areas of focus**
+- Self-hosted large language models (LLMs)
+- NVIDIA accelerated AI computing
+- Ollama and local inference
+- AI agents and automation
+- Private AI infrastructure
+- Local development and experimentation
+
+My goal is to build an AI environment that prioritizes local execution, data privacy, and independence from cloud-based AI services.
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
@@ -58,68 +91,22 @@ My focus is on long-term infrastructure reliability, decentralization, open-sour
   <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,prometheus,grafana,githubactions,git&theme=dark" alt="stack"/>
 </p>
 
-- Linux and server administration  
-- Docker and Docker Compose  
-- Kubernetes (**K3s**)  
-- Tailscale and distributed networking  
-- Blockchain nodes and relay infrastructure  
-- Self-hosted AI and local LLMs  
-- Homelab and high-availability infrastructure  
-
-Also in daily ops: GHCR-pinned node images, Helm, Mithril, CNCLI, Prometheus/Grafana, Discord node alerts.
-
-<img src="./Media/divider.svg" width="320" alt=""/>
-
-## 🌍 Mission
-
-I believe decentralization is about more than technology. It’s about building infrastructure, empowering communities, sharing knowledge, and creating opportunities.
-
-Through **SILEM**, I aim to connect blockchain education and technology with meaningful social impact, particularly in Haiti.
+- Linux / Server Administration  
+- Docker & Docker Compose  
+- Kubernetes (K3s)  
+- Tailscale & Distributed Networking  
+- Blockchain Nodes & Relay Infrastructure  
+- Node Monitoring & Infrastructure Automation  
+- Self-Hosted AI & Local LLMs  
+- Homelab & Distributed Computing  
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
-## Pools I operate
+## 🌍 Mission & philosophy
 
-Visible because they’re live production — not the whole story.
+I believe decentralization is about more than technology. It’s about independence, transparency, resilience, and giving communities access to opportunities.
 
-<div align="center">
-
-| **VOLCY** | **SILEM** |
-|:---:|:---:|
-| <a href="https://github.com/gvolcy/VOLCY"><img src="https://raw.githubusercontent.com/gvolcy/volcy-pool-metadata/main/logo.png" alt="VOLCY" width="96" height="96"/></a> | <a href="https://github.com/gvolcy/SILEM"><img src="https://raw.githubusercontent.com/gvolcy/SILEM/main/icon.png" alt="SILEM" width="64" height="64"/></a> |
-| Independent Cardano SPO | Silem Foundation · social impact |
-| [Cexplorer](https://cexplorer.io/pool/pool1u0u2s080a5plun4acn6s70xa3q98ct7skt88l7w6nnwwyl9ecym) · [AdaPools](https://adapools.org/pool/e3f8a83cefed03fe4ebdc4f50f3cdd880a7c2fd0b2ce7ff9da9cdce2) | [Cexplorer](https://cexplorer.io/pool/pool1yze2j2m286u2evnsphkaz3uyx805wxrg9qqn9ftns43kypl45kq) · [AdaPools](https://adapools.org/pool/20b2a92b6a3eb8acb2700dedd1478431df471868280132a573856362) |
-
-</div>
-
-<details>
-<summary><strong>Fleet snapshot</strong> (optional detail)</summary>
-
-```text
- image   ghcr.io/gvolcy/hybrid-node:cardano-11.1.3
- relays  relaynode1.volcyada.com:3002
-         relaynode2.volcyada.com:3003
-         relaynode3.volcyada.com:3007
- platform Hybrid-Node — Docker · Helm · K3s across Cardano / Apex / Leios / Dijkstra / Midnight
-```
-
-</details>
-
-<img src="./Media/divider.svg" width="320" alt=""/>
-
-## Featured work
-
-<div align="center">
-  <a href="https://github.com/gvolcy/Hybrid-Node">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gvolcy&repo=Hybrid-Node&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1" alt="Hybrid-Node"/>
-  </a>
-  <a href="https://github.com/gvolcy/SILEM">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gvolcy&repo=SILEM&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1" alt="SILEM"/>
-  </a>
-  <a href="https://github.com/gvolcy/VOLCY">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gvolcy&repo=VOLCY&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1" alt="VOLCY"/>
-  </a>
-</div>
+Through **VOLCY** and **SILEM**, I want to contribute to decentralized infrastructure, blockchain education, and meaningful social impact.
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
@@ -128,21 +115,21 @@ Visible because they’re live production — not the whole story.
 - **GitHub:** [github.com/gvolcy](https://github.com/gvolcy)  
 - **Website:** [volcyada.com](https://volcyada.com/)  
 
-Building infrastructure. Supporting decentralization. Contributing to the future of open-source technology.
-
-<img src="./Media/divider.svg" width="320" alt=""/>
-
-## 📊 GitHub pulse
+---
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gvolcy&show_icons=true&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1&ring_color=0E7490" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gvolcy&layout=compact&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" alt="langs"/>
-  <br/>
-  <img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=gvolcy&theme=react-dark&bg_color=0B1220&color=67E8F9&line=22D3EE&point=A5F3FC&area=true&hide_border=true" alt="activity"/>
-</div>
+
+**Building independently. Operating infrastructure. Supporting decentralization. Exploring the future of local AI.**
 
 <br/>
 
-<div align="center">
-<sub>Montréal · VolcyADA · SILEM Foundation</sub>
+<a href="https://github.com/gvolcy/Hybrid-Node">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=gvolcy&repo=Hybrid-Node&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1" alt="Hybrid-Node"/>
+</a>
+
+<br/><br/>
+
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=gvolcy&show_icons=true&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&icon_color=22D3EE&text_color=CBD5E1&ring_color=0E7490" alt="stats"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gvolcy&layout=compact&theme=radical&hide_border=true&bg_color=0B1220&title_color=67E8F9&text_color=CBD5E1" alt="langs"/>
+
 </div>

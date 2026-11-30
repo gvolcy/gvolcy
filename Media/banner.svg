@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="gvolcy">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Hi, I'm Greg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B1220"/>
@@ -26,8 +26,8 @@
     <ellipse cx="600" cy="180" rx="360" ry="120"/>
   </g>
   <line x1="80" y1="300" x2="1120" y2="300" stroke="url(#glow)" stroke-width="2"/>
-  <text x="600" y="145" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="58" font-weight="700" fill="#F8FAFC">Hi, I’m Greg</text>
-  <text x="600" y="195" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="22" font-weight="600" fill="url(#accent)">Cardano SPO · Blockchain Infrastructure · Local AI</text>
-  <text x="600" y="245" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#A5F3FC">ITN veteran · reliable decentralized ops · open-source</text>
-  <text x="600" y="280" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">Cardano · DijkstraNet · Midnight · Leios · Apex Fusion · SILEM</text>
+  <text x="600" y="140" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="56" font-weight="700" fill="#F8FAFC">Hi, I’m Greg</text>
+  <text x="600" y="188" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="url(#accent)">Independent Infrastructure Operator</text>
+  <text x="600" y="228" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#A5F3FC">Cardano SPO · Multi-Chain Infrastructure · Local AI</text>
+  <text x="600" y="268" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">ITN 2019 · reliable · secure · independently operated</text>
 </svg>
