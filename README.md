@@ -127,6 +127,18 @@ Production **stake-pool + multi-chain node ops**. I keep BPs quiet around leader
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
+### 🗓️ public ops cadence
+
+Real commits only (no empty noise) — keeps the rank climbing the honest way:
+
+| Cadence | Where | Examples |
+|--------:|:------|:---------|
+| **Weekly** | [Hybrid-Node](https://github.com/gvolcy/Hybrid-Node) | watchers, entrypoint hardening, chain packs, docs |
+| **As needed** | [VOLCY](https://github.com/gvolcy/VOLCY) / [SILEM](https://github.com/gvolcy/SILEM) / metadata repos | logos, CIP-6 JSON, explorer links |
+| **Profile** | [gvolcy/gvolcy](https://github.com/gvolcy/gvolcy) | fleet pin strip, badges, running image tag |
+
+<img src="./Media/divider.svg" width="320" alt=""/>
+
 ### 📊 github pulse
 
 <div align="center">
