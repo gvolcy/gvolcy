@@ -29,6 +29,10 @@
 
 ### Overview
 
+```text
+ now   cardano-11.1.3  ·  Mithril signer  ·  Aquarium / Fluid online
+```
+
 Independent infrastructure operator focused on **reliable decentralized networks**, production Cardano stake-pool ops, multi-chain node fleets, and **self-hosted AI**.
 
 Operating since the Cardano **Incentivized Testnet (2019)**: block production, relays, Mithril signing, and testnet participation across emerging protocols — with an emphasis on security, uptime, and operational independence.
@@ -58,7 +62,7 @@ Operating since the Cardano **Incentivized Testnet (2019)**: block production, r
 |------:|:------|
 | **Cardano** | Mainnet BPs & relays · pool ops · ecosystem infra |
 | **Mithril** | Production **Mithril signer** — stake-based snapshots / light-client path |
-| **Aquarium** | **Aquarium node** on the **Fluid Tokens** network |
+| **Aquarium** | **Aquarium node** on [Fluid Tokens](https://fluidtokens.com) |
 | **DijkstraNet** | Testnet infrastructure & participation |
 | **Midnight** | Privacy-network infrastructure |
 | **Leios** | Scalability research / testnet ops |
