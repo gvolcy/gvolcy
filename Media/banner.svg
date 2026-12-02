@@ -1,35 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="gvolcy — infrastructure">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="gvolcy">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="50%" stop-color="#0C1929"/>
-      <stop offset="100%" stop-color="#0A3A4A"/>
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#FFF8F1"/>
+      <stop offset="100%" stop-color="#FFE8D0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F58C19"/>
+      <stop offset="100%" stop-color="#E05A00"/>
     </linearGradient>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
-      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#67E8F9"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
+      <stop offset="0%" stop-color="#F58C19" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F58C19" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F58C19" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#67E8F9" stroke-opacity="0.06" stroke-width="1"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F58C19" stroke-opacity="0.08" stroke-width="1"/>
     </pattern>
   </defs>
   <rect width="1200" height="320" fill="url(#bg)"/>
   <rect width="1200" height="320" fill="url(#grid)"/>
-  <!-- corner brackets -->
-  <g stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+  <g stroke="#F58C19" stroke-opacity="0.55" stroke-width="1.75" fill="none">
     <path d="M40 70 V40 H70"/>
     <path d="M1130 70 V40 H1100"/>
     <path d="M40 250 V280 H70"/>
     <path d="M1130 250 V280 H1100"/>
   </g>
-  <text x="600" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="6" fill="#67E8F9" fill-opacity="0.85">INFRASTRUCTURE · PROTOCOL OPS</text>
-  <text x="600" y="175" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="52" font-weight="700" fill="#F8FAFC">gvolcy</text>
-  <text x="600" y="215" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="500" fill="url(#accent)">Independent operator · Cardano · Multi-chain · Local AI</text>
-  <line x1="280" y1="245" x2="920" y2="245" stroke="url(#line)" stroke-width="1.5"/>
-  <text x="600" y="275" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">Mithril signer  ·  Aquarium / Fluid  ·  K3s fleets  ·  ITN 2019</text>
+  <text x="600" y="112" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="5" fill="#E05A00">INFRASTRUCTURE · PROTOCOL OPS</text>
+  <text x="600" y="172" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="54" font-weight="700" fill="#1A1A1A">gvolcy</text>
+  <text x="600" y="212" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="600" fill="url(#accent)">Independent operator · Cardano · Multi-chain · Local AI</text>
+  <line x1="260" y1="240" x2="940" y2="240" stroke="url(#line)" stroke-width="2"/>
+  <text x="600" y="272" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#6B5A4A">Mithril signer  ·  Aquarium / Fluid  ·  K3s fleets  ·  ITN 2019</text>
 </svg>
