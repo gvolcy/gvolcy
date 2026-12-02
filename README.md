@@ -18,7 +18,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=67E8F9&center=true&vCenter=true&width=820&height=48&lines=Independent+Infrastructure+Operator;Cardano+SPO+%7C+Multi-Chain+Infrastructure+%7C+Local+AI;Building+independently.+Operating+infrastructure." alt="typing headline"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=67E8F9&center=true&vCenter=true&width=860&height=48&lines=Independent+Infrastructure+Operator;Cardano+SPO+%7C+Mithril+Signer+%7C+Aquarium+(Fluid);Multi-Chain+Infrastructure+%7C+Local+AI" alt="typing headline"/>
 
 <img src="./Media/divider.svg" width="320" alt=""/>
 
@@ -26,11 +26,11 @@
 
 ## Hi, I’m Greg 👋
 
-**Independent Infrastructure Operator · Cardano SPO · Multi-Chain Infrastructure · Local AI**
+**Independent Infrastructure Operator · Cardano SPO · Mithril Signer · Multi-Chain · Local AI**
 
 I’m an independent infrastructure operator with a focus on decentralized networks, blockchain infrastructure, self-hosted systems, and open-source technology.
 
-My journey in the Cardano ecosystem began during the **Incentivized Testnet (ITN) in 2019**. Since then, I’ve been involved in stake pool operations, block production, relay infrastructure, and multi-network testnet participation.
+My journey in the Cardano ecosystem began during the **Incentivized Testnet (ITN) in 2019**. Since then, I’ve been involved in stake pool operations, block production, relay infrastructure, **Mithril signing**, and multi-network testnet participation — including an **Aquarium node** on the Fluid Tokens network.
 
 My focus is building reliable, secure, and independently operated infrastructure while exploring the intersection of blockchain technology and locally hosted artificial intelligence.
 
@@ -42,6 +42,8 @@ My focus is building reliable, secure, and independently operated infrastructure
 |--:|:--|
 | **VOLCY Pool** | Independent Cardano stake pool operations and network participation |
 | **Cardano** | Mainnet infrastructure, block production, relays, and ecosystem development |
+| **Mithril** | Mithril signer — contributing to Cardano’s stake-based light-client / snapshot protocol |
+| **Aquarium** | Aquarium node operator on the **Fluid Tokens** network |
 | **DijkstraNet** | Testnet infrastructure and network participation |
 | **Midnight** | Privacy-focused blockchain infrastructure and ecosystem participation |
 | **Leios** | Cardano scalability research and testnet participation |
