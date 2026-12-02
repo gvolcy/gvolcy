@@ -1,33 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Hi, I'm Greg">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="gvolcy — infrastructure">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B1220"/>
-      <stop offset="55%" stop-color="#102A43"/>
-      <stop offset="100%" stop-color="#0E7490"/>
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0C1929"/>
+      <stop offset="100%" stop-color="#0A3A4A"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#67E8F9"/>
       <stop offset="100%" stop-color="#38BDF8"/>
     </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#67E8F9" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="360" fill="url(#bg)"/>
-  <g fill="#67E8F9" opacity="0.18">
-    <circle cx="120" cy="70" r="2"/><circle cx="180" cy="110" r="2"/><circle cx="240" cy="60" r="2"/>
-    <circle cx="980" cy="80" r="2"/><circle cx="1040" cy="130" r="2"/><circle cx="1100" cy="70" r="2"/>
-    <circle cx="900" cy="280" r="2"/><circle cx="200" cy="290" r="2"/><circle cx="600" cy="40" r="2"/>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <!-- corner brackets -->
+  <g stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5" fill="none">
+    <path d="M40 70 V40 H70"/>
+    <path d="M1130 70 V40 H1100"/>
+    <path d="M40 250 V280 H70"/>
+    <path d="M1130 250 V280 H1100"/>
   </g>
-  <g fill="none" stroke="#67E8F9" stroke-opacity="0.25" stroke-width="1.5">
-    <ellipse cx="600" cy="180" rx="280" ry="90"/>
-    <ellipse cx="600" cy="180" rx="360" ry="120"/>
-  </g>
-  <line x1="80" y1="300" x2="1120" y2="300" stroke="url(#glow)" stroke-width="2"/>
-  <text x="600" y="140" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="56" font-weight="700" fill="#F8FAFC">Hi, I’m Greg</text>
-  <text x="600" y="188" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="20" font-weight="600" fill="url(#accent)">Independent Infrastructure Operator</text>
-  <text x="600" y="228" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#A5F3FC">Cardano SPO · Mithril Signer · Aquarium (Fluid) · Local AI</text>
-  <text x="600" y="268" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#94A3B8">ITN 2019 · reliable · secure · independently operated</text>
+  <text x="600" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="6" fill="#67E8F9" fill-opacity="0.85">INFRASTRUCTURE · PROTOCOL OPS</text>
+  <text x="600" y="175" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="52" font-weight="700" fill="#F8FAFC">gvolcy</text>
+  <text x="600" y="215" text-anchor="middle" font-family="ui-sans-serif, system-ui, Segoe UI, Helvetica, Arial" font-size="18" font-weight="500" fill="url(#accent)">Independent operator · Cardano · Multi-chain · Local AI</text>
+  <line x1="280" y1="245" x2="920" y2="245" stroke="url(#line)" stroke-width="1.5"/>
+  <text x="600" y="275" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">Mithril signer  ·  Aquarium / Fluid  ·  K3s fleets  ·  ITN 2019</text>
 </svg>
